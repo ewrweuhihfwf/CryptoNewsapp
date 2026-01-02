@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_language"
+        android:title="@string/action_language"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_date_filter"
+        android:title="@string/action_date_filter"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_coin_filter"
+        android:title="@string/action_coin_filter"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_reset_filters"
+        android:title="@string/action_reset_filters"
+        app:showAsAction="never" />
+
+</menu>

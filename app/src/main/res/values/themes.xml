@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.CryptoNews" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/blue_500</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/blue_200</item>
+        <item name="colorOnPrimaryContainer">@color/black</item>
+    </style>
+
+    <style name="Theme.CryptoNews" parent="Base.Theme.CryptoNews" />
+</resources>
